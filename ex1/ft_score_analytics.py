@@ -7,7 +7,7 @@
 #   By: danicamp <danicamp@student.42porto.com>      +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/07/02 18:25:22 by danicamp            #+#    #+#            #
-#   Updated: 2026/07/02 19:21:41 by danicamp           ###   ########.fr      #
+#   Updated: 2026/07/06 13:16:43 by danicamp           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -16,7 +16,7 @@ import sys
 
 def ft_score_analytics() -> None:
     print("=== Player Score Analytics ===")
-    players: list[int] = []
+    players: list[float] = []
     for arg in sys.argv[1:]:
         try:
             players += [float(arg)]
